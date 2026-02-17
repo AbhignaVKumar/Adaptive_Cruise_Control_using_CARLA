@@ -180,7 +180,3 @@ Real-time sensor noise modeling
 
 Reinforcement learning–based adaptive tuning of control parameters
 
-## License
-
-This project is released under the MIT License.
-You are free to use, modify, and distribute it with attribution.
